@@ -1,0 +1,11 @@
+name: CustomEnchants
+version: 1.0.0
+main: com.example.customenchants.CustomEnchants
+api-version: '1.21'
+description: Кастомные зачарования как ванильные - Бульдозер и Лесоруб
+
+commands:
+  ce:
+    description: Список и выдача кастомных зачарований
+    usage: /ce [give <enchant> [level] | reload]
+    permission: customenchants.admin
